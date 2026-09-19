@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — مذكر العبادات</title>
+<style>
+  :root {
+    --bg: #F8F6F0;
+    --card: #FFFFFF;
+    --border: #E8E0D5;
+    --text-primary: #0D4715;
+    --text-secondary: #4A6B50;
+    --text-muted: #8A8A8A;
+    --brand: #1B8A3E;
+    --brand-soft: #E8F5E9;
+    --accent-gold: #C9A84C;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121212;
+      --card: #1E1E1E;
+      --border: #333333;
+      --text-primary: #F0F0F0;
+      --text-secondary: #B0B0B0;
+      --text-muted: #808080;
+      --brand: #4CAF50;
+      --brand-soft: #1B3A1F;
+      --accent-gold: #E0C070;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #121212;
+    --card: #1E1E1E;
+    --border: #333333;
+    --text-primary: #F0F0F0;
+    --text-secondary: #B0B0B0;
+    --text-muted: #808080;
+    --brand: #4CAF50;
+    --brand-soft: #1B3A1F;
+    --accent-gold: #E0C070;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+    line-height: 1.9;
+    padding: 0;
+  }
+
+  .header {
+    background: linear-gradient(135deg, var(--brand), var(--text-primary));
+    color: #FFFFFF;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+
+  .header .icon {
+    font-size: 44px;
+    margin-bottom: 8px;
+  }
+
+  .header h1 {
+    margin: 0 0 8px;
+    font-size: 1.7rem;
+  }
+
+  .header p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 0.95rem;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: -24px auto 60px;
+    padding: 0 20px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  }
+
+  .card h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.15rem;
+    color: var(--brand);
+    margin-top: 0;
+    margin-bottom: 14px;
+  }
+
+  .card p, .card li {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+  }
+
+  .card ul {
+    padding-inline-start: 22px;
+    margin: 8px 0;
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 0.82rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+
+  .highlight {
+    background: var(--brand-soft);
+    border-inline-start: 4px solid var(--brand);
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+  }
+
+  footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    padding: 20px;
+  }
+
+  a { color: var(--brand); }
+
+  @media (max-width: 480px) {
+    .header h1 { font-size: 1.4rem; }
+    .card { padding: 22px 18px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="icon">📿</div>
+    <h1>سياسة الخصوصية</h1>
+    <p>تطبيق مذكر العبادات</p>
+  </div>
+
+  <div class="container">
+
+    <div class="card">
+      <span class="badge">آخر تحديث: سبتمبر 2026</span>
+      <p>
+        نحن في "مذكر العبادات" نحترم خصوصيتك بشكل كامل. توضح هذه السياسة
+        ما هي البيانات التي يتعامل معها التطبيق، وكيف نستخدمها، ولماذا
+        نطلب بعض الأذونات على جهازك.
+      </p>
+      <div class="highlight">
+        📌 الخلاصة السريعة: التطبيق لا يجمع ولا يرسل أي بيانات شخصية إلى
+        أي خادم خارجي. كل شيء يُحفظ محلياً على جهازك فقط.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>📦 البيانات التي يحفظها التطبيق</h2>
+      <p>يقوم التطبيق بحفظ البيانات التالية <strong>محلياً على جهازك فقط</strong>، دون إرسالها لأي مكان:</p>
+      <ul>
+        <li>أوقات تذكيرات الصباح والمساء التي تحددها.</li>
+        <li>عدد مرات التسبيح والتكبير والتحميد التي تسجلها.</li>
+        <li>اختيارك للمظهر (فاتح / داكن / تلقائي).</li>
+        <li>حالة تفعيل أو إيقاف الإشعارات.</li>
+      </ul>
+      <p>هذه البيانات تُستخدم فقط لتشغيل ميزات التطبيق نفسه، ولا يمكن لأي طرف آخر الوصول إليها.</p>
+    </div>
+
+    <div class="card">
+      <h2>🚫 ما لا يفعله التطبيق</h2>
+      <ul>
+        <li>لا يجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك.</li>
+        <li>لا يتتبع موقعك الجغرافي.</li>
+        <li>لا يشارك أي بيانات مع أطراف ثالثة أو شركات إعلانية.</li>
+        <li>لا يحتوي على إعلانات.</li>
+        <li>لا يتطلب اتصالاً بالإنترنت لعمل أي ميزة أساسية.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🔔 الأذونات المطلوبة على جهازك</h2>
+      <p>يطلب التطبيق إذن <strong>الإشعارات</strong> فقط، وذلك لغرض واحد:
+      إرسال تذكير محلي في الوقت الذي تحدده أنت لأذكار الصباح والمساء.
+      لا يُستخدم هذا الإذن لأي غرض آخر، ويمكنك سحبه في أي وقت من إعدادات
+      جهازك دون أن يؤثر ذلك على باقي ميزات التطبيق.</p>
+    </div>
+
+    <div class="card">
+      <h2>👶 خصوصية الأطفال</h2>
+      <p>التطبيق مناسب لجميع الأعمار ولا يحتوي على أي محتوى غير لائق.
+      بما أن التطبيق لا يجمع أي بيانات شخصية من أي مستخدم أياً كان عمره،
+      فلا توجد مخاطر خصوصية إضافية تتعلق بالأطفال.</p>
+    </div>
+
+    <div class="card">
+      <h2>🔄 التغييرات على هذه السياسة</h2>
+      <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر لتعكس أي تغييرات
+      في ميزات التطبيق. سيُعرض تاريخ آخر تحديث دائماً أعلى هذه الصفحة،
+      وننصحك بمراجعتها بين الحين والآخر.</p>
+    </div>
+
+    <div class="card">
+      <h2>✉️ تواصل معنا</h2>
+      <p>لأي استفسار يخص هذه السياسة أو التطبيق، يمكنك التواصل عبر:</p>
+      <p><strong>البريد الإلكتروني:</strong> <a href="mailto:your-email@example.com">ahmad.khadrah@gmail.com</a></p>
+      <p style="font-size:0.85rem; color: var(--text-muted);">
+        (استبدل هذا البريد ببريدك الفعلي قبل نشر الصفحة)
+      </p>
+    </div>
+
+  </div>
+
+  <footer>
+    مذكر العبادات © 2026 — جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
